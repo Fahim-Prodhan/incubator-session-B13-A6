@@ -1,0 +1,130 @@
+[
+  {
+    "id": 1,
+    "name": "AI Writing Assistant",
+    "icon": "🤖",
+    "desc": "Context-aware AI that learns your voice and helps overcome writer's block with smart suggestions.",
+    "price": 29,
+    "period": "one-time",
+    "tag": "bestseller",
+    "tagType": "bestseller",
+    "features": [
+      "Unlimited suggestions",
+      "Tone & voice matching",
+      "Plot hole detector",
+      "Multi-genre support"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Story Outliner Pro",
+    "icon": "🗺️",
+    "desc": "Visual chapter mapper and scene planner with character arc tracking and timeline view.",
+    "price": 19,
+    "period": "one-time",
+    "tag": "popular",
+    "tagType": "popular",
+    "features": [
+      "Drag-drop chapter builder",
+      "Character relationship web",
+      "Timeline editor",
+      "Export to Word/PDF"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Cover Design Studio",
+    "icon": "🎨",
+    "desc": "Professional book covers with 500+ genre-specific templates. No design skills needed.",
+    "price": 24,
+    "period": "one-time",
+    "tag": "new",
+    "tagType": "new",
+    "features": [
+      "500+ templates",
+      "Stock photo library",
+      "Typography editor",
+      "Print-ready files (300 DPI)"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Manuscript Formatter",
+    "icon": "📄",
+    "desc": "Submit-ready formatting for every major publisher and self-publishing platform in one click.",
+    "price": 14,
+    "period": "one-time",
+    "tag": "bestseller",
+    "tagType": "bestseller",
+    "features": [
+      "50+ publisher standards",
+      "KDP, IngramSpark ready",
+      "Footnote & index tools",
+      "EPUB & MOBI export"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Grammar & Style Deep-Check",
+    "icon": "✅",
+    "desc": "Goes beyond Grammarly. Catches passive voice overuse, pacing issues, clichés, and genre tropes.",
+    "price": 18,
+    "period": "monthly",
+    "tag": "popular",
+    "tagType": "popular",
+    "features": [
+      "Genre-aware style rules",
+      "Readability scores",
+      "Cliché detector",
+      "Dialogue naturalness check"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Publisher Submission Tracker",
+    "icon": "📬",
+    "desc": "Manage simultaneous submissions to agents and publishers. Never miss a deadline or a follow-up.",
+    "price": 12,
+    "period": "monthly",
+    "tag": "new",
+    "tagType": "new",
+    "features": [
+      "Contact database (2000+ agents)",
+      "Deadline reminders",
+      "Response analytics",
+      "Query letter templates"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Royalty Analytics Dashboard",
+    "icon": "💰",
+    "desc": "Connect all your publishing platforms and see earnings, trends, and projections in one place.",
+    "price": 22,
+    "period": "monthly",
+    "tag": "popular",
+    "tagType": "popular",
+    "features": [
+      "Amazon, Apple, Kobo sync",
+      "Monthly royalty reports",
+      "Geo performance map",
+      "Tax-ready export"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Writing Sprint Timer",
+    "icon": "⏱️",
+    "desc": "Gamified Pomodoro timer built for writers. Track daily word counts, streaks, and personal bests.",
+    "price": 9,
+    "period": "one-time",
+    "tag": "new",
+    "tagType": "new",
+    "features": [
+      "Word count goals",
+      "Daily streak tracker",
+      "Ambient sound library",
+      "Export writing logs"
+    ]
+  }
+]
